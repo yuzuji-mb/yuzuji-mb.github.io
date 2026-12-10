@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゆず爺杯 | GBVSRオンライン大会</title>
+<style>
+:root{--bg:#ffffff;--bg2:#eef5f0;--card:#ffffff;--line:#cfdfd3;--txt:#1d2a21;--sub:#5c6f61;--green:#0b5d34;--green2:#128a4c;--cyan:#0b5d34}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.7}
+a{color:var(--green2)}
+header{position:sticky;top:0;background:rgba(255,255,255,.94);border-bottom:3px solid #f5b921;z-index:10}
+.nav{max-width:1080px;margin:auto;display:flex;gap:20px;align-items:center;padding:12px 16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;color:var(--txt);text-decoration:none}
+.logo span{color:var(--green)}
+.nav a.nl{color:var(--sub);text-decoration:none;font-size:14px}
+.hero{background:linear-gradient(170deg,#e7f3ea 0%,#ffffff 70%);padding:72px 16px 56px;text-align:center;border-bottom:1px solid var(--line)}
+.hero .kicker{color:var(--green);letter-spacing:.3em;font-size:13px;font-weight:700}
+.hero h1{font-size:52px;font-weight:900;margin:10px 0 6px}
+.logoimg{width:min(520px,84%);height:auto;display:block;margin:0 auto 12px}
+.hero p{color:var(--sub)}
+.next{max-width:720px;margin:28px auto 0;background:var(--card);border:2px solid var(--green);border-radius:14px;padding:22px;box-shadow:0 6px 24px rgba(11,93,52,.10)}
+.next .ttl{display:inline-block;background:#ffd94d;color:#4a3800;font-weight:800;padding:2px 14px;border-radius:999px}
+.next .date{font-size:28px;font-weight:900;margin:4px 0}
+.btns{display:flex;gap:12px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px}
+.btn.gold{background:#ffd94d;color:#3a2f00;border:1px solid #e6a817}
+.btn.ghost{border:1px solid var(--green);color:var(--green)}
+section{max-width:1080px;margin:auto;padding:44px 16px 8px}
+h2{font-size:24px;font-weight:900;border-left:5px solid var(--green);padding-left:12px;margin-bottom:18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card .n{font-size:30px;font-weight:900;color:var(--green)}
+.card .l{color:var(--sub);font-size:13px}
+ul.facts{list-style:none}
+ul.facts li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{background:var(--green);color:#ffffff;font-size:12px}
+td.c,th.c{text-align:center}
+td.win{color:var(--green);font-weight:700}
+.tblwrap{overflow-x:auto;border-radius:12px}
+footer{margin-top:56px;border-top:1px solid var(--line);padding:28px 16px;text-align:center;color:var(--sub);font-size:13px}
+.champ{background:linear-gradient(120deg,rgba(247,201,72,.16),transparent);border:1px solid #e6a817;border-radius:12px;padding:18px}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">ゆず爺<span>杯</span></a>
+<a class="nl" href="#next">次回開催</a><a class="nl" href="#about">大会について</a><a class="nl" href="#winners">優勝者一覧</a><a class="nl" href="#join">参加方法</a>
+</div></header>
+
+<div class="hero">
+<img class="logoimg" src="logo.png" alt="ゆず爺杯 YUZUJI CUP — Granblue Fantasy Versus: Rising">
+<p>毎月 第2・第4水曜日 21:00 開催のGBVSRオンライン大会<br>GBVS運営事務局の公式イベントサポート対象大会</p>
+<div class="next" id="next">
+<div class="ttl">NEXT — 次回開催</div>
+<div class="date">第112回　2026年12月23日（水）21:00</div>
+<p style="color:var(--sub)">エントリー締切：当日20:45 ／ チェックイン開始 18:30</p>
+<div class="btns">
+<a class="btn gold" href="https://tonamel.com/competition/6VHca" target="_blank" rel="noopener">Tonamelでエントリー</a>
+<a class="btn ghost" href="https://www.youtube.com/live/67seOKwCO34" target="_blank" rel="noopener">YouTube配信</a>
+</div></div>
+</div>
+
+<section id="about"><h2>大会について</h2>
+<ul class="facts">
+<li>📅 <b>開催日程</b>：毎月 第2・第4水曜日 21:00〜（2022年2月から継続開催）</li>
+<li>⚔️ <b>形式</b>：ダブルエリミネーション ／ BO3（2本先取）</li>
+<li>🎮 <b>対応機種</b>：PS4 / PS5 / Switch 2 / PC（クロスプレイ対応）</li>
+<li>🏆 <b>賞品</b>：公式イベントサポートのアクスタ等（同月にES大会で優勝した方は賞品対象外）</li>
+<li>🌍 <b>Overseas players welcome!</b> Live chat announcements in English are available.</li>
+</ul>
+<div class="cards" style="margin-top:14px">
+<div class="card"><div class="n">111回</div><div class="l">開催回数</div></div>
+<div class="card"><div class="n">3,580人</div><div class="l">延べ参加者数</div></div>
+<div class="card"><div class="n">444人</div><div class="l">実参加者数</div></div>
+<div class="card"><div class="n">37人</div><div class="l">優勝経験者</div></div>
+</div>
+</section>
+
+<section><h2>最新結果 — 第111回（2026年12月9日）</h2>
+<div class="champ">
+<p>🏆 <b>優勝：ところてん</b>（ヴェイン）　🥈 準優勝：Goenitz（グラン）　🥉 3位：アルカジ（アバベリ）</p>
+<p style="color:var(--sub);font-size:14px">参加者35名 ／ ところてん選手は初優勝</p>
+</div>
+</section>
+
+<section id="winners"><h2>優勝者一覧</h2>
+<div class="tblwrap"><table>
+<tr><th class="c">回</th><th class="c">日付</th><th>優勝</th><th>準優勝</th><th>3位</th><th class="c">参加者数</th><th class="c">大会ページ</th></tr>
+<tr><td class="c">第111回</td><td class="c">2026/12/09</td><td class="win">ところてん</td><td>Goenitz</td><td>アルカジ</td><td class="c">35名</td><td class="c"><a href="https://tonamel.com/competition/QsU2v" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第110回</td><td class="c">2026/11/25</td><td class="win">翔さん。</td><td>SK</td><td>メンマちゃん</td><td class="c">29名</td><td class="c"><a href="https://tonamel.com/competition/SFvTc" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第109回</td><td class="c">2026/11/11</td><td class="win">こやお</td><td>えくすかりばーん</td><td>翔さん。</td><td class="c">16名</td><td class="c"><a href="https://tonamel.com/competition/GP6vL" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第108回</td><td class="c">2026/10/28</td><td class="win">小雨</td><td>翔さん。</td><td>ワイト炸裂</td><td class="c">28名</td><td class="c"><a href="https://tonamel.com/competition/dEqdB" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第107回</td><td class="c">2026/10/14</td><td class="win">ミライアス</td><td>メンマちゃん</td><td>IBSG｜ルーキーズ</td><td class="c">22名</td><td class="c"><a href="https://tonamel.com/competition/Wr35o" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第106回</td><td class="c">2026/09/23</td><td class="win">お魚さん</td><td>翔さん。</td><td>小雨</td><td class="c">27名</td><td class="c"><a href="https://tonamel.com/competition/xeXUp" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第105回</td><td class="c">2026/09/09</td><td class="win">陽ノ下光</td><td>メンマちゃん</td><td>翔さん。</td><td class="c">31名</td><td class="c"><a href="https://tonamel.com/competition/qeGH0" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第104回</td><td class="c">2026/08/26</td><td class="win">ザンドリ</td><td>Goenitz</td><td>ソルメイ</td><td class="c">41名</td><td class="c"><a href="https://tonamel.com/competition/5s5Sn" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第103回</td><td class="c">2026/08/12</td><td class="win">Goenitz</td><td>こやお</td><td>hauko</td><td class="c">30名</td><td class="c"><a href="https://tonamel.com/competition/X1E7X" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第102回</td><td class="c">2026/07/22</td><td class="win">おずさん</td><td>翔さん。</td><td>七星の煌めき</td><td class="c">47名</td><td class="c"><a href="https://tonamel.com/competition/wCLqF" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第101回</td><td class="c">2026/07/08</td><td class="win">ザンドリ</td><td>Revo ｜ ジン</td><td>さくさく</td><td class="c">30名</td><td class="c"><a href="https://tonamel.com/competition/Zyksh" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第100回</td><td class="c">2026/06/24</td><td class="win">かむら鈴莉</td><td>SK</td><td>Player72627559</td><td class="c">75名</td><td class="c"><a href="https://tonamel.com/competition/wXmjl" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第99回</td><td class="c">2026/06/10</td><td class="win">お魚さん</td><td>ストラ斗</td><td>ゆずみかん</td><td class="c">25名</td><td class="c"><a href="https://tonamel.com/competition/sGdQj" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第98回</td><td class="c">2026/05/27</td><td class="win">madadamae</td><td>Goenitz</td><td>メンマちゃん</td><td class="c">26名</td><td class="c"><a href="https://tonamel.com/competition/IZ9y2" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第97回</td><td class="c">2026/05/13</td><td class="win">IBUSHIGIN｜とろろ</td><td>かむら鈴莉</td><td>こやお</td><td class="c">35名</td><td class="c"><a href="https://tonamel.com/competition/gliE5" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第96回</td><td class="c">2026/04/22</td><td class="win">こやお</td><td>ソルメイ</td><td>va va</td><td class="c">45名</td><td class="c"><a href="https://tonamel.com/competition/CSeNr" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第95回</td><td class="c">2026/04/08</td><td class="win">めがりす</td><td>さくさく</td><td>あんにゅい</td><td class="c">33名</td><td class="c"><a href="https://tonamel.com/competition/NkkKE" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第94回</td><td class="c">2026/03/25</td><td class="win">Moccoly</td><td>ぶちぬき</td><td>キノ</td><td class="c">46名</td><td class="c"><a href="https://tonamel.com/competition/L4jBj" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第93回</td><td class="c">2026/03/11</td><td class="win">翔さん。</td><td>ヒラヌル</td><td>おそフェ</td><td class="c">41名</td><td class="c"><a href="https://tonamel.com/competition/1lHkQ" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第92回</td><td class="c">2026/02/25</td><td class="win">こやお</td><td>翔さん。</td><td>Revo ｜ ジン</td><td class="c">32名</td><td class="c"><a href="https://tonamel.com/competition/jL1O6" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第91回</td><td class="c">2026/02/11</td><td class="win">JFK</td><td>こやお</td><td>かむら鈴莉</td><td class="c">22名</td><td class="c"><a href="https://tonamel.com/competition/5zE7l" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第90回</td><td class="c">2026/01/28</td><td class="win">翔さん。</td><td>メンマちゃん</td><td>ぶちぬき</td><td class="c">30名</td><td class="c"><a href="https://tonamel.com/competition/sxEAm" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第89回</td><td class="c">2025/12/17</td><td class="win">P P P</td><td>Goenitz</td><td>ゆずみかん</td><td class="c">37名</td><td class="c"><a href="https://tonamel.com/competition/mMAsM" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第88回</td><td class="c">2025/12/03</td><td class="win">おそフェ</td><td>ぶちぬき</td><td>メンマちゃん</td><td class="c">26名</td><td class="c"><a href="https://tonamel.com/competition/AZfmU" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第87回</td><td class="c">2025/11/19</td><td class="win">IBSG｜ルーキーズ</td><td>お魚さん</td><td>こやお</td><td class="c">32名</td><td class="c"><a href="https://tonamel.com/competition/cWoaf" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第86回</td><td class="c">2025/11/05</td><td class="win">P P P</td><td>IBUSHIGIN｜とろろ</td><td>メンマちゃん</td><td class="c">34名</td><td class="c"><a href="https://tonamel.com/competition/l1W0h" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第85回</td><td class="c">2025/10/22</td><td class="win">Goenitz</td><td>Revo ｜ ジン</td><td>barutorec</td><td class="c">41名</td><td class="c"><a href="https://tonamel.com/competition/oxIoW" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第84回</td><td class="c">2025/10/08</td><td class="win">ぶちぬき</td><td>こやお</td><td>カキフライ</td><td class="c">23名</td><td class="c"><a href="https://tonamel.com/competition/SA5FU" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第83回</td><td class="c">2025/09/24</td><td class="win">お魚さん</td><td>こやお</td><td>P P P</td><td class="c">34名</td><td class="c"><a href="https://tonamel.com/competition/s3pQk" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第82回</td><td class="c">2025/08/20</td><td class="win">メーテラ</td><td>ぶちぬき</td><td>お魚さん</td><td class="c">26名</td><td class="c"><a href="https://tonamel.com/competition/zQfoU" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第81回</td><td class="c">2025/08/06</td><td class="win">riya</td><td>P P P</td><td>さくさく</td><td class="c">27名</td><td class="c"><a href="https://tonamel.com/competition/xHEFQ" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第80回</td><td class="c">2025/07/23</td><td class="win">メーテラ</td><td>ザンドリ</td><td>てるてるてるこ</td><td class="c">38名</td><td class="c"><a href="https://tonamel.com/competition/HvOxb" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第79回</td><td class="c">2025/07/09</td><td class="win">こやお</td><td>メーテラ</td><td>barutorec</td><td class="c">38名</td><td class="c"><a href="https://tonamel.com/competition/3EuJR" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第78回</td><td class="c">2025/06/25</td><td class="win">さんちさんはカンタロスです</td><td>さくさく</td><td>madadamae</td><td class="c">45名</td><td class="c"><a href="https://tonamel.com/competition/pyWvE" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第77回</td><td class="c">2025/06/11</td><td class="win">barutorec</td><td>翔さん。</td><td>お魚さん</td><td class="c">39名</td><td class="c"><a href="https://tonamel.com/competition/lLm3s" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第76回</td><td class="c">2025/05/28</td><td class="win">さんちさんはカンタロスです</td><td>日本サメ映画学会</td><td>D</td><td class="c">26名</td><td class="c"><a href="https://tonamel.com/competition/YJ9aO" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第75回</td><td class="c">2025/05/14</td><td class="win">お魚さん</td><td>小雨</td><td>barutorec</td><td class="c">56名</td><td class="c"><a href="https://tonamel.com/competition/Y8hLJ" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第74回</td><td class="c">2025/04/30</td><td class="win">さくさく</td><td>メーテラ</td><td>ひさな</td><td class="c">47名</td><td class="c"><a href="https://tonamel.com/competition/PG08G" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第73回</td><td class="c">2025/04/16</td><td class="win">Goenitz</td><td>barutorec</td><td>Revo ｜ ジン</td><td class="c">41名</td><td class="c"><a href="https://tonamel.com/competition/HWAdF" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第72回</td><td class="c">2025/04/02</td><td class="win">ぱたぽん</td><td>キノ</td><td>翔さん。</td><td class="c">50名</td><td class="c"><a href="https://tonamel.com/competition/a49Oy" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第71回</td><td class="c">2025/03/19</td><td class="win">メーテラ</td><td>陽ノ下光</td><td>たかし</td><td class="c">44名</td><td class="c"><a href="https://tonamel.com/competition/2BGlG" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第70回</td><td class="c">2025/03/05</td><td class="win">P P P</td><td>ぶちぬき</td><td>barutorec</td><td class="c">22名</td><td class="c"><a href="https://tonamel.com/competition/dRmyC" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第69回</td><td class="c">2025/02/19</td><td class="win">barutorec</td><td>たこ　japan</td><td>P P P</td><td class="c">42名</td><td class="c"><a href="https://tonamel.com/competition/j8A5z" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第68回</td><td class="c">2025/02/05</td><td class="win">さんちさんはカンタロスです</td><td>わっふる</td><td>ザンドリ</td><td class="c">37名</td><td class="c"><a href="https://tonamel.com/competition/ZXeeD" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第67回</td><td class="c">2025/01/22</td><td class="win">barutorec</td><td>翔さん。</td><td>Revo ｜ ジン</td><td class="c">45名</td><td class="c"><a href="https://tonamel.com/competition/JsFPC" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第66回</td><td class="c">2025/01/08</td><td class="win">こやお</td><td>ザンドリ</td><td>翔さん。</td><td class="c">53名</td><td class="c"><a href="https://tonamel.com/competition/YOWEL" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第65回</td><td class="c">2024/12/25</td><td class="win">しお</td><td>お魚さん</td><td>こやお</td><td class="c">38名</td><td class="c"><a href="https://tonamel.com/competition/PbnAh" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第64回</td><td class="c">2024/11/27</td><td class="win">お魚さん</td><td>ジィニス</td><td>ヤマナ</td><td class="c">32名</td><td class="c"><a href="https://tonamel.com/competition/DIWO1" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第63回</td><td class="c">2024/11/13</td><td class="win">わっふる</td><td>さんちさんはカンタロスです</td><td>翔さん。</td><td class="c">50名</td><td class="c"><a href="https://tonamel.com/competition/6W3TD" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第62回</td><td class="c">2024/10/30</td><td class="win">葵</td><td>P P P</td><td>まぶしん</td><td class="c">46名</td><td class="c"><a href="https://tonamel.com/competition/bGCcR" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第61回</td><td class="c">2024/10/16</td><td class="win">翔さん。</td><td>barutorec</td><td>Revo ｜ ジン</td><td class="c">31名</td><td class="c"><a href="https://tonamel.com/competition/KMlsy" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第60回</td><td class="c">2024/10/02</td><td class="win">IMM ｜ RQ</td><td>さんちさんはカンタロスです</td><td>ぱたぽん</td><td class="c">36名</td><td class="c"><a href="https://tonamel.com/competition/HT4Eg" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第59回</td><td class="c">2024/09/11</td><td class="win">ぶちぬき</td><td>P P P</td><td>メーテラ</td><td class="c">37名</td><td class="c"><a href="https://tonamel.com/competition/Yh1l2" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第58回</td><td class="c">2024/08/28</td><td class="win">お魚さん</td><td>わっふる</td><td>たこ　japan</td><td class="c">41名</td><td class="c"><a href="https://tonamel.com/competition/7VM8h" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第57回</td><td class="c">2024/08/14</td><td class="win">IMM ｜ RQ</td><td>お魚さん</td><td>barutorec</td><td class="c">30名</td><td class="c"><a href="https://tonamel.com/competition/7wFjR" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第56回</td><td class="c">2024/07/24</td><td class="win">barutorec</td><td>Goenitz</td><td>メーテラ</td><td class="c">38名</td><td class="c"><a href="https://tonamel.com/competition/PjBDb" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第55回</td><td class="c">2024/07/10</td><td class="win">IMM ｜ RQ</td><td>メーテラ</td><td>こやお</td><td class="c">38名</td><td class="c"><a href="https://tonamel.com/competition/GvR4F" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第54回</td><td class="c">2024/06/26</td><td class="win">barutorec</td><td>小雨</td><td>Goenitz</td><td class="c">29名</td><td class="c"><a href="https://tonamel.com/competition/z5LLS" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第53回</td><td class="c">2024/06/12</td><td class="win">こやお</td><td>IMM ｜ RQ</td><td>P P P</td><td class="c">28名</td><td class="c"><a href="https://tonamel.com/competition/B0ZLa" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第52回</td><td class="c">2024/06/05</td><td class="win">IMM ｜ RQ</td><td>ジィニス</td><td>barutorec</td><td class="c">28名</td><td class="c"><a href="https://tonamel.com/competition/LquJD" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第51回</td><td class="c">2024/05/08</td><td class="win">IBUSHIGIN｜とろろ</td><td>Goenitz</td><td>ジィニス</td><td class="c">42名</td><td class="c"><a href="https://tonamel.com/competition/6Fl7O" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第50回</td><td class="c">2024/04/24</td><td class="win">翔さん。</td><td>P P P</td><td>ミライアス</td><td class="c">45名</td><td class="c"><a href="https://tonamel.com/competition/KrXlj" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第49回</td><td class="c">2024/04/10</td><td class="win">IBSG｜ルーキーズ</td><td>メーテラ</td><td>こやお</td><td class="c">41名</td><td class="c"><a href="https://tonamel.com/competition/c721k" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第48回</td><td class="c">2024/03/27</td><td class="win">メーテラ</td><td>たこ　japan</td><td>barutorec</td><td class="c">35名</td><td class="c"><a href="https://tonamel.com/competition/bpu0C" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第47回</td><td class="c">2024/03/13</td><td class="win">小雨</td><td>こやお</td><td>ぱたぽん</td><td class="c">36名</td><td class="c"><a href="https://tonamel.com/competition/AM0wr" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第46回</td><td class="c">2024/02/28</td><td class="win">スライム</td><td>IBSG｜ルーキーズ</td><td>barutorec</td><td class="c">40名</td><td class="c"><a href="https://tonamel.com/competition/oejBN" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第45回</td><td class="c">2024/02/14</td><td class="win">Goenitz</td><td>メーテラ</td><td>barutorec</td><td class="c">45名</td><td class="c"><a href="https://tonamel.com/competition/6vJwX" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第44回</td><td class="c">2024/02/07</td><td class="win">メーテラ</td><td>barutorec</td><td>JFK</td><td class="c">36名</td><td class="c"><a href="https://tonamel.com/competition/NVYqK" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第43回</td><td class="c">2024/01/31</td><td class="win">IMM ｜ RQ</td><td>バギー</td><td>キウイ＠すかしなげ</td><td class="c">53名</td><td class="c"><a href="https://tonamel.com/competition/E73Zo" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第42回</td><td class="c">2024/01/24</td><td class="win">IBSG｜ルーキーズ</td><td>IMM ｜ RQ</td><td>IBUSHIGIN｜とろろ</td><td class="c">53名</td><td class="c"><a href="https://tonamel.com/competition/fPD35" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第41回</td><td class="c">2023/11/22</td><td class="win">Moccoly</td><td>JFK</td><td>pomesama</td><td class="c">32名</td><td class="c"><a href="https://tonamel.com/competition/Sl4lS" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第40回</td><td class="c">2023/11/08</td><td class="win">Moccoly</td><td>pomesama</td><td>まぶしん</td><td class="c">34名</td><td class="c"><a href="https://tonamel.com/competition/8qR0C" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第39回</td><td class="c">2023/10/25</td><td class="win">それいけサンドバッグ</td><td>小雨</td><td>こやお</td><td class="c">17名</td><td class="c"><a href="https://tonamel.com/competition/eAQ68" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第38回</td><td class="c">2023/10/11</td><td class="win">IBUSHIGIN｜とろろ</td><td>JFK</td><td>こやお</td><td class="c">18名</td><td class="c"><a href="https://tonamel.com/competition/NYxuI" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第37回</td><td class="c">2023/09/27</td><td class="win">まぶしん</td><td>Goenitz</td><td>Moccoly</td><td class="c">16名</td><td class="c"><a href="https://tonamel.com/competition/sdWFc" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第36回</td><td class="c">2023/09/13</td><td class="win">Moccoly</td><td>たこ　japan</td><td>お魚さん</td><td class="c">22名</td><td class="c"><a href="https://tonamel.com/competition/jvoqQ" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第35回</td><td class="c">2023/07/26</td><td class="win">IBSG｜ルーキーズ</td><td>日本サメ映画学会</td><td>たかし</td><td class="c">23名</td><td class="c"><a href="https://tonamel.com/competition/KaNPk" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第34回</td><td class="c">2023/07/12</td><td class="win">翔さん。</td><td>IBUSHIGIN｜とろろ</td><td>メーテラ</td><td class="c">29名</td><td class="c"><a href="https://tonamel.com/competition/94S9S" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第33回</td><td class="c">2023/06/28</td><td class="win">まぶしん</td><td>IBSG｜ルーキーズ</td><td>JFK</td><td class="c">17名</td><td class="c"><a href="https://tonamel.com/competition/D86DI" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第32回</td><td class="c">2023/06/14</td><td class="win">メーテラ</td><td>IBUSHIGIN｜とろろ</td><td>日本サメ映画学会</td><td class="c">23名</td><td class="c"><a href="https://tonamel.com/competition/Usa8M" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第31回</td><td class="c">2023/05/24</td><td class="win">まぶしん</td><td>たかし</td><td>こやお</td><td class="c">29名</td><td class="c"><a href="https://tonamel.com/competition/AtTo4" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第30回</td><td class="c">2023/05/10</td><td class="win">こやお</td><td>Moccoly</td><td>さんちさんはカンタロスです</td><td class="c">24名</td><td class="c"><a href="https://tonamel.com/competition/Udc6r" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第29回</td><td class="c">2023/03/22</td><td class="win">IBSG｜ルーキーズ</td><td>Goenitz</td><td>ミライアス</td><td class="c">23名</td><td class="c"><a href="https://tonamel.com/competition/xpYew" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第28回</td><td class="c">2023/03/08</td><td class="win">Goenitz</td><td>IBSG｜ルーキーズ</td><td>こやお</td><td class="c">25名</td><td class="c"><a href="https://tonamel.com/competition/DmaBq" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第27回</td><td class="c">2023/02/22</td><td class="win">こやお</td><td>たかし</td><td>Moccoly</td><td class="c">28名</td><td class="c"><a href="https://tonamel.com/competition/UuTsu" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第26回</td><td class="c">2023/02/08</td><td class="win">IBUSHIGIN｜とろろ</td><td>わっふる</td><td>れっと</td><td class="c">37名</td><td class="c"><a href="https://tonamel.com/competition/iGC9O" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第25回</td><td class="c">2023/01/25</td><td class="win">わっふる</td><td>IBUSHIGIN｜とろろ</td><td>さんちさんはカンタロスです</td><td class="c">20名</td><td class="c"><a href="https://tonamel.com/competition/TMj1a" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第24回</td><td class="c">2023/01/11</td><td class="win">IBUSHIGIN｜とろろ</td><td>さんちさんはカンタロスです</td><td>pomesama</td><td class="c">27名</td><td class="c"><a href="https://tonamel.com/competition/EWRtf" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第23回</td><td class="c">2022/12/28</td><td class="win">こやお</td><td>pomesama</td><td>わっふる</td><td class="c">26名</td><td class="c"><a href="https://tonamel.com/competition/uuIQR" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第22回</td><td class="c">2022/12/14</td><td class="win">pomesama</td><td>IBSG｜ルーキーズ</td><td>キウイ＠すかしなげ</td><td class="c">26名</td><td class="c"><a href="https://tonamel.com/competition/S3y8h" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第21回</td><td class="c">2022/11/23</td><td class="win">Moccoly</td><td>JFK</td><td>お魚さん</td><td class="c">27名</td><td class="c"><a href="https://tonamel.com/competition/AqzXt" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第20回</td><td class="c">2022/11/09</td><td class="win">IBUSHIGIN｜とろろ</td><td>Goenitz</td><td>Moccoly</td><td class="c">25名</td><td class="c"><a href="https://tonamel.com/competition/kQZAb" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第19回</td><td class="c">2022/10/26</td><td class="win">IBUSHIGIN｜とろろ</td><td>IBSG｜ルーキーズ</td><td>JFK</td><td class="c">26名</td><td class="c"><a href="https://tonamel.com/competition/wH26i" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第18回</td><td class="c">2022/10/12</td><td class="win">れっと</td><td>ミライアス</td><td>まぶしん</td><td class="c">36名</td><td class="c"><a href="https://tonamel.com/competition/yZROl" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第17回</td><td class="c">2022/09/28</td><td class="win">Moccoly</td><td>それいけサンドバッグ</td><td>日本サメ映画学会</td><td class="c">25名</td><td class="c"><a href="https://tonamel.com/competition/L5xE2" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第16回</td><td class="c">2022/09/14</td><td class="win">gamera</td><td>ミライアス</td><td>わっふる</td><td class="c">20名</td><td class="c"><a href="https://tonamel.com/competition/aBVYA" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第15回</td><td class="c">2022/08/24</td><td class="win">わっふる</td><td>こやお</td><td>JFK</td><td class="c">17名</td><td class="c"><a href="https://tonamel.com/competition/F18pk" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第14回</td><td class="c">2022/08/10</td><td class="win">こやお</td><td>葵</td><td>ミライアス</td><td class="c">21名</td><td class="c"><a href="https://tonamel.com/competition/6uc1j" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第13回</td><td class="c">2022/07/27</td><td class="win">gamera</td><td>こやお</td><td>れっと</td><td class="c">26名</td><td class="c"><a href="https://tonamel.com/competition/vNf0J" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第12回</td><td class="c">2022/07/13</td><td class="win">gamera</td><td>たこ　japan</td><td>IBUSHIGIN｜とろろ</td><td class="c">24名</td><td class="c"><a href="https://tonamel.com/competition/ht3tq" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第11回</td><td class="c">2022/06/22</td><td class="win">たこ　japan</td><td>gamera</td><td>ミライアス</td><td class="c">25名</td><td class="c"><a href="https://tonamel.com/competition/uTnYN" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第10回</td><td class="c">2022/06/08</td><td class="win">gamera</td><td>ミライアス</td><td>わっふる</td><td class="c">16名</td><td class="c"><a href="https://tonamel.com/competition/5wD5r" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第9回</td><td class="c">2022/05/25</td><td class="win">わっふる</td><td>pomesama</td><td>さんちさんはカンタロスです</td><td class="c">22名</td><td class="c"><a href="https://tonamel.com/competition/JvGg4" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第8回</td><td class="c">2022/05/11</td><td class="win">IBUSHIGIN｜とろろ</td><td>gamera</td><td>キウイ＠すかしなげ</td><td class="c">22名</td><td class="c"><a href="https://tonamel.com/competition/6g5V7" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第7回</td><td class="c">2022/04/27</td><td class="win">gamera</td><td>メーテラ</td><td>まぶしん</td><td class="c">22名</td><td class="c"><a href="https://tonamel.com/competition/L4c2t" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第6回</td><td class="c">2022/04/13</td><td class="win">gamera</td><td>わっふる</td><td>IBSG｜ルーキーズ</td><td class="c">23名</td><td class="c"><a href="https://tonamel.com/competition/uR3QK" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第5回</td><td class="c">2022/03/30</td><td class="win">わっふる</td><td>pomesama</td><td>翔さん。</td><td class="c">33名</td><td class="c"><a href="https://tonamel.com/competition/cB1g0" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第4回</td><td class="c">2022/03/09</td><td class="win">小雨</td><td>れっと</td><td>ざか</td><td class="c">19名</td><td class="c"><a href="https://tonamel.com/competition/bTgKI" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第3回</td><td class="c">2022/02/23</td><td class="win">メーテラ</td><td>れっと</td><td>それいけサンドバッグ</td><td class="c">17名</td><td class="c"><a href="https://tonamel.com/competition/h2neD" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第2回</td><td class="c">2022/02/16</td><td class="win">Goenitz</td><td>メーテラ</td><td>翔さん。</td><td class="c">22名</td><td class="c"><a href="https://tonamel.com/competition/YeVIt" target="_blank" rel="noopener">Tonamel</a></td></tr>
+<tr><td class="c">第1回</td><td class="c">2022/02/09</td><td class="win">こやお</td><td>メーテラ</td><td>リタ介</td><td class="c">22名</td><td class="c"><a href="https://tonamel.com/competition/PyfQB" target="_blank" rel="noopener">Tonamel</a></td></tr>
+</table></div>
+</section>
+
+<section id="join"><h2>参加方法</h2>
+<ul class="facts">
+<li><b>STEP 1</b>：Tonamelの大会ページからエントリー（締切は当日20:45）</li>
+<li><b>STEP 2</b>：当日チェックイン（18:30〜）を済ませる</li>
+<li><b>STEP 3</b>：21:00開始。進行はYouTube配信とTonamelのトーナメント表で確認</li>
+</ul>
+</section>
+
+<footer>
+主催：ゆず爺（<a href="https://x.com/yuzuji" target="_blank" rel="noopener">@yuzuji</a>） ／ <a href="https://www.youtube.com/channel/UC1x6yn6vppwqYis4yDf-xgg" target="_blank" rel="noopener">YouTube</a> ／ <a href="https://wikiwiki.jp/yuzuji/" target="_blank" rel="noopener">ゆず爺杯Wiki</a><br>
+このサイトはサンプルです
+</footer>
+</body>
+</html>
