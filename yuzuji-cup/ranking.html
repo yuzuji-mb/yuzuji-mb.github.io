@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>参加回数ランキング（GBVSR） | ゆず爺杯</title>
+<style>
+:root{--bg:#ffffff;--bg2:#eef5f0;--card:#ffffff;--line:#cfdfd3;--txt:#1d2a21;--sub:#5c6f61;--green:#0b5d34;--green2:#128a4c;--cyan:#0b5d34}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.7}
+a{color:var(--green2)}
+header{position:sticky;top:0;background:rgba(255,255,255,.94);border-bottom:3px solid #f5b921;z-index:10}
+.nav{max-width:1080px;margin:auto;display:flex;gap:20px;align-items:center;padding:12px 16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;color:var(--txt);text-decoration:none}
+.logo span{color:var(--green)}
+.nav a.nl{color:var(--sub);text-decoration:none;font-size:14px}
+.hero{background:linear-gradient(170deg,#e7f3ea 0%,#ffffff 70%);padding:72px 16px 56px;text-align:center;border-bottom:1px solid var(--line)}
+.hero .kicker{color:var(--green);letter-spacing:.3em;font-size:13px;font-weight:700}
+.hero h1{font-size:52px;font-weight:900;margin:10px 0 6px}
+.logoimg{width:min(520px,84%);height:auto;display:block;margin:0 auto 12px}
+.hero p{color:var(--sub)}
+.next{max-width:720px;margin:28px auto 0;background:var(--card);border:2px solid var(--green);border-radius:14px;padding:22px;box-shadow:0 6px 24px rgba(11,93,52,.10)}
+.next .ttl{display:inline-block;background:#ffd94d;color:#4a3800;font-weight:800;padding:2px 14px;border-radius:999px}
+.next .date{font-size:28px;font-weight:900;margin:4px 0}
+.btns{display:flex;gap:12px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px}
+.btn.gold{background:#ffd94d;color:#3a2f00;border:1px solid #e6a817}
+.btn.ghost{border:1px solid var(--green);color:var(--green)}
+section{max-width:1080px;margin:auto;padding:44px 16px 8px}
+h2{font-size:24px;font-weight:900;border-left:5px solid var(--green);padding-left:12px;margin-bottom:18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card .n{font-size:30px;font-weight:900;color:var(--green)}
+.card .l{color:var(--sub);font-size:13px}
+ul.facts{list-style:none}
+ul.facts li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{background:var(--green);color:#ffffff;font-size:12px}
+td.c,th.c{text-align:center}
+td.win{color:var(--green);font-weight:700}
+.tblwrap{overflow-x:auto;border-radius:12px}
+footer{margin-top:56px;border-top:1px solid var(--line);padding:28px 16px;text-align:center;color:var(--sub);font-size:13px}
+.champ{background:linear-gradient(120deg,rgba(247,201,72,.16),transparent);border:1px solid #e6a817;border-radius:12px;padding:18px}
+
+.pagehero{background:linear-gradient(170deg,#e7f3ea 0%,#ffffff 75%);padding:44px 16px 30px;text-align:center;border-bottom:1px solid var(--line)}
+.pagehero h1{font-size:34px;font-weight:900}
+.pagehero p{color:var(--sub)}
+h3{font-size:18px;font-weight:800;margin:22px 0 10px;color:var(--green)}
+.qa{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.qa .q{font-weight:800;color:var(--green)}
+</style>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">ゆず爺<span>杯</span></a><a class="nl" href="index.html">トップ</a><a class="nl" href="guide.html">参加ガイド</a><a class="nl" href="history.html">歩み</a><a class="nl" href="ranking.html">参加回数ランキング</a><a class="nl" href="special.html">特別大会</a><a class="nl" href="index.html#winners">優勝者一覧</a></div></header>
+<div class="pagehero"><h1>参加回数ランキング</h1><p>第1回〜第110回・全参加者444人</p></div>
+<section>
+<p>第1回〜第110回（2026年11月25日）までの全参加者444人の参加回数と入賞回数。同一人物の複数アカウントは統合して集計。</p>
+<div class="tblwrap"><table><tr><th class="c">順位</th><th class="">名前</th><th class="c">参加回数</th><th class="c">優勝</th><th class="c">準優勝</th><th class="c">3位</th><th class="">初参加</th><th class="">最終参加</th></tr><tr><td class="c">1</td><td class="">岡崎ヨシ</td><td class="c">96</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第5回</td><td class="">第110回</td></tr>
+<tr><td class="c">2</td><td class="">たまc-300in</td><td class="c">79</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第110回</td></tr>
+<tr><td class="c">3</td><td class="">こやお</td><td class="c">77</td><td class="c">11</td><td class="c">7</td><td class="c">9</td><td class="">第1回</td><td class="">第109回</td></tr>
+<tr><td class="c">4</td><td class="">JFK</td><td class="c">77</td><td class="c">1</td><td class="c">3</td><td class="c">4</td><td class="">第11回</td><td class="">第110回</td></tr>
+<tr><td class="c">5</td><td class="">MASA</td><td class="c">68</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第2回</td><td class="">第110回</td></tr>
+<tr><td class="c">6</td><td class="">リタ介</td><td class="c">60</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="">第1回</td><td class="">第102回</td></tr>
+<tr><td class="c">7</td><td class="">ぶちぬき</td><td class="c">57</td><td class="c">2</td><td class="c">4</td><td class="c">1</td><td class="">第20回</td><td class="">第102回</td></tr>
+<tr><td class="c">8</td><td class="">メーテラ</td><td class="c">55</td><td class="c">7</td><td class="c">8</td><td class="c">3</td><td class="">第1回</td><td class="">第110回</td></tr>
+<tr><td class="c">9</td><td class="">お魚さん</td><td class="c">54</td><td class="c">6</td><td class="c">3</td><td class="c">4</td><td class="">第6回</td><td class="">第106回</td></tr>
+<tr><td class="c">10</td><td class="">もとあき</td><td class="c">52</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第102回</td></tr>
+<tr><td class="c">11</td><td class="">barutorec</td><td class="c">51</td><td class="c">5</td><td class="c">3</td><td class="c">9</td><td class="">第42回</td><td class="">第110回</td></tr>
+<tr><td class="c">12</td><td class="">ミライアス</td><td class="c">47</td><td class="c">1</td><td class="c">3</td><td class="c">4</td><td class="">第2回</td><td class="">第107回</td></tr>
+<tr><td class="c">13</td><td class="">翔さん。</td><td class="c">46</td><td class="c">6</td><td class="c">6</td><td class="c">7</td><td class="">第2回</td><td class="">第110回</td></tr>
+<tr><td class="c">14</td><td class="">セリエス</td><td class="c">44</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第17回</td><td class="">第100回</td></tr>
+<tr><td class="c">15</td><td class="">わっふる</td><td class="c">43</td><td class="c">5</td><td class="c">4</td><td class="c">3</td><td class="">第5回</td><td class="">第108回</td></tr>
+<tr><td class="c">16</td><td class="">日本サメ映画学会</td><td class="c">43</td><td class="c">0</td><td class="c">2</td><td class="c">2</td><td class="">第5回</td><td class="">第104回</td></tr>
+<tr><td class="c">17</td><td class="">IBSG｜ルーキーズ</td><td class="c">42</td><td class="c">5</td><td class="c">5</td><td class="c">2</td><td class="">第2回</td><td class="">第107回</td></tr>
+<tr><td class="c">18</td><td class="">P P P</td><td class="c">42</td><td class="c">3</td><td class="c">4</td><td class="c">3</td><td class="">第48回</td><td class="">第104回</td></tr>
+<tr><td class="c">19</td><td class="">超勇者</td><td class="c">40</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第5回</td><td class="">第57回</td></tr>
+<tr><td class="c">20</td><td class="">アルカジ</td><td class="c">38</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第48回</td><td class="">第110回</td></tr>
+<tr><td class="c">21</td><td class="">amimon</td><td class="c">37</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第5回</td><td class="">第57回</td></tr>
+<tr><td class="c">22</td><td class="">ししゃも</td><td class="c">35</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第15回</td><td class="">第110回</td></tr>
+<tr><td class="c">23</td><td class="">Goenitz</td><td class="c">34</td><td class="c">6</td><td class="c">8</td><td class="c">1</td><td class="">第2回</td><td class="">第104回</td></tr>
+<tr><td class="c">24</td><td class="">メンマちゃん</td><td class="c">32</td><td class="c">0</td><td class="c">3</td><td class="c">4</td><td class="">第73回</td><td class="">第110回</td></tr>
+<tr><td class="c">25</td><td class="">Revo ｜ ジン</td><td class="c">31</td><td class="c">0</td><td class="c">2</td><td class="c">4</td><td class="">第42回</td><td class="">第107回</td></tr>
+<tr><td class="c">26</td><td class="">カキフライ</td><td class="c">31</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="">第41回</td><td class="">第107回</td></tr>
+<tr><td class="c">27</td><td class="">さんちさんはカンタロスです</td><td class="c">30</td><td class="c">3</td><td class="c">3</td><td class="c">3</td><td class="">第4回</td><td class="">第82回</td></tr>
+<tr><td class="c">28</td><td class="">香港勢</td><td class="c">29</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第15回</td><td class="">第100回</td></tr>
+<tr><td class="c">29</td><td class="">Moccoly</td><td class="c">28</td><td class="c">6</td><td class="c">1</td><td class="c">3</td><td class="">第17回</td><td class="">第101回</td></tr>
+<tr><td class="c">30</td><td class="">Culesthina.H@yojimbo</td><td class="c">28</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第18回</td><td class="">第96回</td></tr>
+<tr><td class="c">30</td><td class="">メガネたけし</td><td class="c">28</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第72回</td></tr>
+<tr><td class="c">32</td><td class="">さくさく</td><td class="c">27</td><td class="c">1</td><td class="c">2</td><td class="c">2</td><td class="">第8回</td><td class="">第105回</td></tr>
+<tr><td class="c">33</td><td class="">freedom</td><td class="c">27</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第17回</td><td class="">第74回</td></tr>
+<tr><td class="c">33</td><td class="">鈴木@ディムロス</td><td class="c">27</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第45回</td><td class="">第95回</td></tr>
+<tr><td class="c">35</td><td class="">SK</td><td class="c">26</td><td class="c">0</td><td class="c">2</td><td class="c">0</td><td class="">第49回</td><td class="">第110回</td></tr>
+<tr><td class="c">36</td><td class="">ひさな</td><td class="c">26</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="">第40回</td><td class="">第105回</td></tr>
+<tr><td class="c">36</td><td class="">ポテチキン</td><td class="c">26</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第63回</td><td class="">第109回</td></tr>
+<tr><td class="c">38</td><td class="">それいけサンドバッグ</td><td class="c">25</td><td class="c">1</td><td class="c">1</td><td class="c">1</td><td class="">第2回</td><td class="">第108回</td></tr>
+<tr><td class="c">39</td><td class="">ちゅんもも</td><td class="c">25</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第54回</td><td class="">第110回</td></tr>
+<tr><td class="c">39</td><td class="">らくりつ</td><td class="c">25</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第76回</td></tr>
+<tr><td class="c">39</td><td class="">ヤマナ</td><td class="c">25</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="">第7回</td><td class="">第103回</td></tr>
+<tr><td class="c">42</td><td class="">小雨</td><td class="c">24</td><td class="c">3</td><td class="c">3</td><td class="c">1</td><td class="">第1回</td><td class="">第110回</td></tr>
+<tr><td class="c">43</td><td class="">DAI</td><td class="c">24</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第5回</td><td class="">第90回</td></tr>
+<tr><td class="c">44</td><td class="">まぶしん</td><td class="c">23</td><td class="c">3</td><td class="c">0</td><td class="c">4</td><td class="">第4回</td><td class="">第102回</td></tr>
+<tr><td class="c">45</td><td class="">れっと</td><td class="c">23</td><td class="c">1</td><td class="c">2</td><td class="c">2</td><td class="">第3回</td><td class="">第92回</td></tr>
+<tr><td class="c">46</td><td class="">ミネズミ</td><td class="c">23</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第44回</td><td class="">第96回</td></tr>
+<tr><td class="c">47</td><td class="">IBUSHIGIN｜とろろ</td><td class="c">22</td><td class="c">8</td><td class="c">4</td><td class="c">2</td><td class="">第7回</td><td class="">第97回</td></tr>
+<tr><td class="c">48</td><td class="">キノ</td><td class="c">21</td><td class="c">0</td><td class="c">1</td><td class="c">1</td><td class="">第30回</td><td class="">第100回</td></tr>
+<tr><td class="c">49</td><td class="">葵</td><td class="c">20</td><td class="c">1</td><td class="c">1</td><td class="c">0</td><td class="">第2回</td><td class="">第89回</td></tr>
+<tr><td class="c">50</td><td class="">BUZZ│korius</td><td class="c">20</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第44回</td><td class="">第108回</td></tr>
+<tr><td class="c">50</td><td class="">まっちょ</td><td class="c">20</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第18回</td><td class="">第97回</td></tr>
+<tr><td class="c">50</td><td class="">隆聖39</td><td class="c">20</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第49回</td><td class="">第97回</td></tr>
+<tr><td class="c">53</td><td class="">desangel213</td><td class="c">19</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第59回</td><td class="">第110回</td></tr>
+<tr><td class="c">53</td><td class="">ヨシタ</td><td class="c">19</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第2回</td><td class="">第92回</td></tr>
+<tr><td class="c">55</td><td class="">BL小鳥</td><td class="c">18</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第8回</td><td class="">第72回</td></tr>
+<tr><td class="c">55</td><td class="">Player75865876</td><td class="c">18</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第91回</td><td class="">第110回</td></tr>
+<tr><td class="c">55</td><td class="">みぐり/早瀬</td><td class="c">18</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第46回</td><td class="">第105回</td></tr>
+<tr><td class="c">58</td><td class="">たかし</td><td class="c">17</td><td class="c">0</td><td class="c">2</td><td class="c">2</td><td class="">第12回</td><td class="">第100回</td></tr>
+<tr><td class="c">59</td><td class="">ソルメイ</td><td class="c">17</td><td class="c">0</td><td class="c">1</td><td class="c">1</td><td class="">第3回</td><td class="">第106回</td></tr>
+<tr><td class="c">60</td><td class="">みけおじ</td><td class="c">17</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第58回</td><td class="">第104回</td></tr>
+<tr><td class="c">60</td><td class="">山忍</td><td class="c">17</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第26回</td><td class="">第110回</td></tr>
+<tr><td class="c">62</td><td class="">gamera</td><td class="c">16</td><td class="c">6</td><td class="c">2</td><td class="c">0</td><td class="">第5回</td><td class="">第106回</td></tr>
+<tr><td class="c">63</td><td class="">〜みみ〜</td><td class="c">16</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第11回</td><td class="">第98回</td></tr>
+<tr><td class="c">63</td><td class="">りんご</td><td class="c">16</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第36回</td><td class="">第71回</td></tr>
+<tr><td class="c">63</td><td class="">桜花</td><td class="c">16</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第54回</td><td class="">第100回</td></tr>
+<tr><td class="c">66</td><td class="">ぱたぽん</td><td class="c">15</td><td class="c">1</td><td class="c">0</td><td class="c">2</td><td class="">第18回</td><td class="">第72回</td></tr>
+<tr><td class="c">67</td><td class="">とんかつ</td><td class="c">15</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第53回</td><td class="">第107回</td></tr>
+<tr><td class="c">67</td><td class="">ウサスオ</td><td class="c">15</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第54回</td><td class="">第104回</td></tr>
+<tr><td class="c">67</td><td class="">ロンド</td><td class="c">15</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第100回</td></tr>
+<tr><td class="c">67</td><td class="">偽〆(める)</td><td class="c">15</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第93回</td></tr>
+<tr><td class="c">67</td><td class="">鷺乃＊【さぎの】</td><td class="c">15</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第41回</td><td class="">第107回</td></tr>
+<tr><td class="c">72</td><td class="">かむら鈴莉</td><td class="c">14</td><td class="c">1</td><td class="c">1</td><td class="c">1</td><td class="">第82回</td><td class="">第108回</td></tr>
+<tr><td class="c">73</td><td class="">Player72627559</td><td class="c">14</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="">第56回</td><td class="">第110回</td></tr>
+<tr><td class="c">73</td><td class="">七海とぱ</td><td class="c">14</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第57回</td><td class="">第100回</td></tr>
+<tr><td class="c">75</td><td class="">pomesama</td><td class="c">13</td><td class="c">1</td><td class="c">4</td><td class="c">2</td><td class="">第5回</td><td class="">第47回</td></tr>
+<tr><td class="c">76</td><td class="">cryle008</td><td class="c">13</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第53回</td><td class="">第93回</td></tr>
+<tr><td class="c">76</td><td class="">ワイト炸裂</td><td class="c">13</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="">第95回</td><td class="">第110回</td></tr>
+<tr><td class="c">78</td><td class="">たこ　japan</td><td class="c">12</td><td class="c">1</td><td class="c">4</td><td class="c">1</td><td class="">第5回</td><td class="">第92回</td></tr>
+<tr><td class="c">79</td><td class="">陽ノ下光</td><td class="c">12</td><td class="c">1</td><td class="c">1</td><td class="c">0</td><td class="">第49回</td><td class="">第105回</td></tr>
+<tr><td class="c">80</td><td class="">hauko</td><td class="c">12</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="">第7回</td><td class="">第106回</td></tr>
+<tr><td class="c">80</td><td class="">va va</td><td class="c">12</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="">第5回</td><td class="">第105回</td></tr>
+<tr><td class="c">80</td><td class="">ネヴァサ</td><td class="c">12</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第78回</td><td class="">第108回</td></tr>
+<tr><td class="c">83</td><td class="">IMM ｜ RQ</td><td class="c">11</td><td class="c">5</td><td class="c">2</td><td class="c">0</td><td class="">第42回</td><td class="">第88回</td></tr>
+<tr><td class="c">84</td><td class="">madadamae</td><td class="c">11</td><td class="c">1</td><td class="c">0</td><td class="c">1</td><td class="">第66回</td><td class="">第104回</td></tr>
+<tr><td class="c">85</td><td class="">もっさん</td><td class="c">11</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第46回</td><td class="">第95回</td></tr>
+<tr><td class="c">85</td><td class="">ゴ三カス</td><td class="c">11</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第93回</td></tr>
+<tr><td class="c">85</td><td class="">センカル</td><td class="c">11</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第3回</td><td class="">第79回</td></tr>
+<tr><td class="c">85</td><td class="">七星の煌めき</td><td class="c">11</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="">第50回</td><td class="">第110回</td></tr>
+<tr><td class="c">89</td><td class="">Laphroaig</td><td class="c">10</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第85回</td></tr>
+<tr><td class="c">89</td><td class="">Needy@ぐらばとっ！部</td><td class="c">10</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第81回</td><td class="">第108回</td></tr>
+<tr><td class="c">89</td><td class="">hiragumo_1132</td><td class="c">10</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第82回</td><td class="">第107回</td></tr>
+<tr><td class="c">89</td><td class="">どあ</td><td class="c">10</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第8回</td><td class="">第101回</td></tr>
+<tr><td class="c">89</td><td class="">ゲヘナシロモップ</td><td class="c">10</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第73回</td></tr>
+<tr><td class="c">89</td><td class="">コダックおじさん</td><td class="c">10</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第98回</td></tr>
+<tr><td class="c">89</td><td class="">未知格闘術</td><td class="c">10</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第50回</td><td class="">第107回</td></tr>
+<tr><td class="c">89</td><td class="">黒瀬</td><td class="c">10</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第30回</td><td class="">第94回</td></tr>
+<tr><td class="c">97</td><td class="">ザンドリ</td><td class="c">9</td><td class="c">2</td><td class="c">2</td><td class="c">1</td><td class="">第61回</td><td class="">第104回</td></tr>
+<tr><td class="c">98</td><td class="">おそフェ</td><td class="c">9</td><td class="c">1</td><td class="c">0</td><td class="c">1</td><td class="">第69回</td><td class="">第106回</td></tr>
+<tr><td class="c">99</td><td class="">ヒラヌル</td><td class="c">9</td><td class="c">0</td><td class="c">1</td><td class="c">0</td><td class="">第43回</td><td class="">第105回</td></tr>
+<tr><td class="c">100</td><td class="">seimei</td><td class="c">9</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第53回</td><td class="">第104回</td></tr>
+<tr><td class="c">100</td><td class="">ホッパーさん</td><td class="c">9</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第30回</td></tr>
+<tr><td class="c">100</td><td class="">ラテ</td><td class="c">9</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第44回</td><td class="">第76回</td></tr>
+<tr><td class="c">100</td><td class="">後祭カーユユVTuber</td><td class="c">9</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第36回</td><td class="">第63回</td></tr>
+<tr><td class="c">100</td><td class="">雷狐まてりある</td><td class="c">9</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第57回</td><td class="">第109回</td></tr>
+<tr><td class="c">105</td><td class="">AIR</td><td class="c">8</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第67回</td></tr>
+<tr><td class="c">105</td><td class="">Player40263185</td><td class="c">8</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第47回</td><td class="">第110回</td></tr>
+<tr><td class="c">105</td><td class="">tetoloid</td><td class="c">8</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第45回</td><td class="">第101回</td></tr>
+<tr><td class="c">105</td><td class="">かいん</td><td class="c">8</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第12回</td></tr>
+<tr><td class="c">105</td><td class="">くらすて</td><td class="c">8</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第81回</td><td class="">第103回</td></tr>
+<tr><td class="c">105</td><td class="">つちのこ</td><td class="c">8</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第79回</td><td class="">第106回</td></tr>
+<tr><td class="c">105</td><td class="">ぽじこ</td><td class="c">8</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第57回</td><td class="">第99回</td></tr>
+<tr><td class="c">105</td><td class="">ゆずみかん</td><td class="c">8</td><td class="c">0</td><td class="c">0</td><td class="c">2</td><td class="">第63回</td><td class="">第99回</td></tr>
+<tr><td class="c">105</td><td class="">白米らいす</td><td class="c">8</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第73回</td><td class="">第91回</td></tr>
+<tr><td class="c">114</td><td class="">ストラ斗</td><td class="c">7</td><td class="c">0</td><td class="c">1</td><td class="c">0</td><td class="">第6回</td><td class="">第105回</td></tr>
+<tr><td class="c">115</td><td class="">FromC</td><td class="c">7</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第45回</td><td class="">第75回</td></tr>
+<tr><td class="c">115</td><td class="">GREEN</td><td class="c">7</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第67回</td><td class="">第82回</td></tr>
+<tr><td class="c">115</td><td class="">あやち</td><td class="c">7</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第101回</td><td class="">第110回</td></tr>
+<tr><td class="c">115</td><td class="">しゅわまる</td><td class="c">7</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第72回</td><td class="">第86回</td></tr>
+<tr><td class="c">115</td><td class="">ななし</td><td class="c">7</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第81回</td><td class="">第110回</td></tr>
+<tr><td class="c">115</td><td class="">ほろ</td><td class="c">7</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第45回</td><td class="">第79回</td></tr>
+<tr><td class="c">115</td><td class="">りょて</td><td class="c">7</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第73回</td><td class="">第105回</td></tr>
+<tr><td class="c">115</td><td class="">キウイ＠すかしなげ</td><td class="c">7</td><td class="c">0</td><td class="c">0</td><td class="c">3</td><td class="">第2回</td><td class="">第47回</td></tr>
+<tr><td class="c">115</td><td class="">ヘルメン</td><td class="c">7</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第62回</td><td class="">第72回</td></tr>
+<tr><td class="c">115</td><td class="">無職のプー</td><td class="c">7</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第21回</td><td class="">第87回</td></tr>
+<tr><td class="c">125</td><td class="">えくすかりばーん</td><td class="c">6</td><td class="c">0</td><td class="c">1</td><td class="c">0</td><td class="">第97回</td><td class="">第109回</td></tr>
+<tr><td class="c">126</td><td class="">GEEKS ｜ ABEGEN</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第53回</td><td class="">第79回</td></tr>
+<tr><td class="c">126</td><td class="">PO1 ｜ ピチカート</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第66回</td></tr>
+<tr><td class="c">126</td><td class="">saba缶</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第78回</td><td class="">第100回</td></tr>
+<tr><td class="c">126</td><td class="">sushi</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第4回</td><td class="">第46回</td></tr>
+<tr><td class="c">126</td><td class="">きりしー</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第45回</td><td class="">第79回</td></tr>
+<tr><td class="c">126</td><td class="">けろたん</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第74回</td><td class="">第110回</td></tr>
+<tr><td class="c">126</td><td class="">しろごま</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第97回</td><td class="">第110回</td></tr>
+<tr><td class="c">126</td><td class="">てるてるてるこ</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="">第66回</td><td class="">第90回</td></tr>
+<tr><td class="c">126</td><td class="">れれれ</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第109回</td></tr>
+<tr><td class="c">126</td><td class="">イワシ</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第75回</td><td class="">第102回</td></tr>
+<tr><td class="c">126</td><td class="">クロネコ</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第95回</td><td class="">第101回</td></tr>
+<tr><td class="c">126</td><td class="">テト（TET）</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第22回</td><td class="">第41回</td></tr>
+<tr><td class="c">126</td><td class="">ネオえもん</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第89回</td></tr>
+<tr><td class="c">126</td><td class="">ポルポラ</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第59回</td></tr>
+<tr><td class="c">126</td><td class="">レイ</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第81回</td><td class="">第86回</td></tr>
+<tr><td class="c">126</td><td class="">有スかな</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第97回</td><td class="">第110回</td></tr>
+<tr><td class="c">126</td><td class="">神木C</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第6回</td><td class="">第29回</td></tr>
+<tr><td class="c">126</td><td class="">腹黒田官兵衛</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第32回</td><td class="">第51回</td></tr>
+<tr><td class="c">126</td><td class="">魔人ビュー</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第31回</td></tr>
+<tr><td class="c">126</td><td class="">黒ぶち</td><td class="c">6</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第66回</td><td class="">第89回</td></tr>
+<tr><td class="c">146</td><td class="">riya</td><td class="c">5</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="">第71回</td><td class="">第100回</td></tr>
+<tr><td class="c">146</td><td class="">めがりす</td><td class="c">5</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="">第94回</td><td class="">第110回</td></tr>
+<tr><td class="c">148</td><td class="">ジィニス</td><td class="c">5</td><td class="c">0</td><td class="c">2</td><td class="c">1</td><td class="">第44回</td><td class="">第68回</td></tr>
+<tr><td class="c">149</td><td class="">CR.アルティメット繊月マン</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第45回</td><td class="">第51回</td></tr>
+<tr><td class="c">149</td><td class="">Player69082407</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第78回</td><td class="">第107回</td></tr>
+<tr><td class="c">149</td><td class="">Robert#R</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第104回</td></tr>
+<tr><td class="c">149</td><td class="">mujiro9</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第6回</td><td class="">第15回</td></tr>
+<tr><td class="c">149</td><td class="">あ</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第6回</td><td class="">第102回</td></tr>
+<tr><td class="c">149</td><td class="">えびし</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第47回</td><td class="">第71回</td></tr>
+<tr><td class="c">149</td><td class="">おーがみ</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第96回</td><td class="">第105回</td></tr>
+<tr><td class="c">149</td><td class="">かみじー</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第58回</td><td class="">第75回</td></tr>
+<tr><td class="c">149</td><td class="">げろしゃぶ</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第77回</td><td class="">第104回</td></tr>
+<tr><td class="c">149</td><td class="">ごマ天🎨💎</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第22回</td><td class="">第27回</td></tr>
+<tr><td class="c">149</td><td class="">じょん</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第68回</td><td class="">第96回</td></tr>
+<tr><td class="c">149</td><td class="">はち</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第18回</td><td class="">第24回</td></tr>
+<tr><td class="c">149</td><td class="">ぶらすと</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第89回</td></tr>
+<tr><td class="c">149</td><td class="">へべれけ</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第57回</td><td class="">第90回</td></tr>
+<tr><td class="c">149</td><td class="">ぽん</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第2回</td><td class="">第69回</td></tr>
+<tr><td class="c">149</td><td class="">キロル</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第71回</td><td class="">第76回</td></tr>
+<tr><td class="c">149</td><td class="">クララネット</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第26回</td><td class="">第78回</td></tr>
+<tr><td class="c">149</td><td class="">セオデラ</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第75回</td><td class="">第88回</td></tr>
+<tr><td class="c">149</td><td class="">デバガメ判事</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第94回</td></tr>
+<tr><td class="c">149</td><td class="">マチカネフクキタル</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第13回</td><td class="">第28回</td></tr>
+<tr><td class="c">149</td><td class="">傲慢ふんりゅー</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第75回</td><td class="">第102回</td></tr>
+<tr><td class="c">149</td><td class="">夢巡ぐりぴ</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第18回</td><td class="">第38回</td></tr>
+<tr><td class="c">149</td><td class="">角をにょきっとお姉ちゃん</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第87回</td><td class="">第94回</td></tr>
+<tr><td class="c">149</td><td class="">교류인KyoRyuJin</td><td class="c">5</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第45回</td><td class="">第67回</td></tr>
+<tr><td class="c">173</td><td class="">スライム</td><td class="c">4</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="">第18回</td><td class="">第92回</td></tr>
+<tr><td class="c">174</td><td class="">@あぷろく</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第47回</td><td class="">第66回</td></tr>
+<tr><td class="c">174</td><td class="">Mikan_Hunter</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第8回</td><td class="">第91回</td></tr>
+<tr><td class="c">174</td><td class="">Player76088959</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第78回</td><td class="">第104回</td></tr>
+<tr><td class="c">174</td><td class="">V8</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第46回</td><td class="">第64回</td></tr>
+<tr><td class="c">174</td><td class="">defiant_ (ディファイアント)</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第73回</td><td class="">第100回</td></tr>
+<tr><td class="c">174</td><td class="">m</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第78回</td><td class="">第96回</td></tr>
+<tr><td class="c">174</td><td class="">omitsu</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第8回</td><td class="">第56回</td></tr>
+<tr><td class="c">174</td><td class="">あんにゅい</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="">第72回</td><td class="">第95回</td></tr>
+<tr><td class="c">174</td><td class="">がく。</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第102回</td><td class="">第105回</td></tr>
+<tr><td class="c">174</td><td class="">きじゅ</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第52回</td><td class="">第69回</td></tr>
+<tr><td class="c">174</td><td class="">しゃり💫</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第62回</td><td class="">第65回</td></tr>
+<tr><td class="c">174</td><td class="">たぬき</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第100回</td></tr>
+<tr><td class="c">174</td><td class="">たまやん</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第4回</td><td class="">第26回</td></tr>
+<tr><td class="c">174</td><td class="">つっくん</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第4回</td><td class="">第108回</td></tr>
+<tr><td class="c">174</td><td class="">はちべー</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第46回</td><td class="">第51回</td></tr>
+<tr><td class="c">174</td><td class="">ひつじん（羊飼いの団長</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第15回</td><td class="">第80回</td></tr>
+<tr><td class="c">174</td><td class="">ふるふる@たかしの嫁</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第22回</td><td class="">第37回</td></tr>
+<tr><td class="c">174</td><td class="">みだりん</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第45回</td></tr>
+<tr><td class="c">174</td><td class="">やこぶれふ/yakovl</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第42回</td></tr>
+<tr><td class="c">174</td><td class="">りく</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第17回</td><td class="">第49回</td></tr>
+<tr><td class="c">174</td><td class="">カミカゼ</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第60回</td></tr>
+<tr><td class="c">174</td><td class="">カラス</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第47回</td><td class="">第50回</td></tr>
+<tr><td class="c">174</td><td class="">バナンザ山本</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第93回</td><td class="">第99回</td></tr>
+<tr><td class="c">174</td><td class="">ピロマヨ</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第2回</td><td class="">第35回</td></tr>
+<tr><td class="c">174</td><td class="">ファンne</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第44回</td><td class="">第68回</td></tr>
+<tr><td class="c">174</td><td class="">メガデス戦闘員</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第71回</td><td class="">第105回</td></tr>
+<tr><td class="c">174</td><td class="">八握剣異戒神将魔虚羅</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第45回</td><td class="">第89回</td></tr>
+<tr><td class="c">174</td><td class="">少年</td><td class="c">4</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第79回</td><td class="">第103回</td></tr>
+<tr><td class="c">202</td><td class="">しお</td><td class="c">3</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="">第50回</td><td class="">第104回</td></tr>
+<tr><td class="c">203</td><td class="">バギー</td><td class="c">3</td><td class="c">0</td><td class="c">1</td><td class="c">0</td><td class="">第21回</td><td class="">第43回</td></tr>
+<tr><td class="c">204</td><td class="">Bennyまる</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第94回</td><td class="">第104回</td></tr>
+<tr><td class="c">204</td><td class="">D</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="">第67回</td><td class="">第76回</td></tr>
+<tr><td class="c">204</td><td class="">Grande</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第56回</td><td class="">第67回</td></tr>
+<tr><td class="c">204</td><td class="">Player18028815</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第56回</td><td class="">第102回</td></tr>
+<tr><td class="c">204</td><td class="">Player31400316</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第66回</td><td class="">第68回</td></tr>
+<tr><td class="c">204</td><td class="">YASU</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第86回</td><td class="">第100回</td></tr>
+<tr><td class="c">204</td><td class="">YeSU所属Vtuber T-Float</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第21回</td><td class="">第32回</td></tr>
+<tr><td class="c">204</td><td class="">kakusumi</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第80回</td><td class="">第100回</td></tr>
+<tr><td class="c">204</td><td class="">kow</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第63回</td><td class="">第89回</td></tr>
+<tr><td class="c">204</td><td class="">sekka62</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第93回</td><td class="">第106回</td></tr>
+<tr><td class="c">204</td><td class="">★TETSU★</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第36回</td><td class="">第73回</td></tr>
+<tr><td class="c">204</td><td class="">いっつう🍤</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第44回</td><td class="">第71回</td></tr>
+<tr><td class="c">204</td><td class="">いろはす</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第49回</td><td class="">第99回</td></tr>
+<tr><td class="c">204</td><td class="">おまー</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第99回</td><td class="">第101回</td></tr>
+<tr><td class="c">204</td><td class="">かう</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第23回</td><td class="">第25回</td></tr>
+<tr><td class="c">204</td><td class="">きゃしゃゆび</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第78回</td><td class="">第90回</td></tr>
+<tr><td class="c">204</td><td class="">けぜろ</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第79回</td><td class="">第106回</td></tr>
+<tr><td class="c">204</td><td class="">こふぁる</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第73回</td><td class="">第96回</td></tr>
+<tr><td class="c">204</td><td class="">ざか</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="">第1回</td><td class="">第5回</td></tr>
+<tr><td class="c">204</td><td class="">しぐれ</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第18回</td><td class="">第22回</td></tr>
+<tr><td class="c">204</td><td class="">ぜろは</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第56回</td><td class="">第63回</td></tr>
+<tr><td class="c">204</td><td class="">つな缶</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第65回</td><td class="">第102回</td></tr>
+<tr><td class="c">204</td><td class="">はいぱーほしにく</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第74回</td><td class="">第77回</td></tr>
+<tr><td class="c">204</td><td class="">ひー</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第73回</td><td class="">第77回</td></tr>
+<tr><td class="c">204</td><td class="">ほしみや</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第32回</td><td class="">第50回</td></tr>
+<tr><td class="c">204</td><td class="">もなすてぃか</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第7回</td><td class="">第19回</td></tr>
+<tr><td class="c">204</td><td class="">ゆうさん02</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第55回</td><td class="">第72回</td></tr>
+<tr><td class="c">204</td><td class="">ゆづり葉</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第72回</td><td class="">第103回</td></tr>
+<tr><td class="c">204</td><td class="">んまは</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第17回</td><td class="">第21回</td></tr>
+<tr><td class="c">204</td><td class="">ガンファイト</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第51回</td></tr>
+<tr><td class="c">204</td><td class="">キュー</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第60回</td><td class="">第94回</td></tr>
+<tr><td class="c">204</td><td class="">サクラ</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第62回</td><td class="">第90回</td></tr>
+<tr><td class="c">204</td><td class="">セクシーラッコ</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第102回</td><td class="">第105回</td></tr>
+<tr><td class="c">204</td><td class="">フィオ＠学生議会長</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第71回</td><td class="">第73回</td></tr>
+<tr><td class="c">204</td><td class="">ポチョムキン(本物)</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第59回</td><td class="">第73回</td></tr>
+<tr><td class="c">204</td><td class="">リリ太郎/BM*Cat</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第3回</td></tr>
+<tr><td class="c">204</td><td class="">井守</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第82回</td><td class="">第84回</td></tr>
+<tr><td class="c">204</td><td class="">佐藤アニサキスブラッドテツロウ</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第8回</td><td class="">第44回</td></tr>
+<tr><td class="c">204</td><td class="">吉ガイル(白)</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第46回</td></tr>
+<tr><td class="c">204</td><td class="">寝不足</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第78回</td><td class="">第97回</td></tr>
+<tr><td class="c">204</td><td class="">広島TEAM iXA / 剛田🐾</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第12回</td><td class="">第29回</td></tr>
+<tr><td class="c">204</td><td class="">青魂</td><td class="c">3</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第20回</td><td class="">第72回</td></tr>
+<tr><td class="c">246</td><td class="">96./くろ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第65回</td><td class="">第100回</td></tr>
+<tr><td class="c">246</td><td class="">Azusa</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第98回</td><td class="">第105回</td></tr>
+<tr><td class="c">246</td><td class="">KAMUI</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第31回</td><td class="">第36回</td></tr>
+<tr><td class="c">246</td><td class="">Naito</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第83回</td><td class="">第85回</td></tr>
+<tr><td class="c">246</td><td class="">Player38448411</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第103回</td><td class="">第104回</td></tr>
+<tr><td class="c">246</td><td class="">Player40357028</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第100回</td><td class="">第110回</td></tr>
+<tr><td class="c">246</td><td class="">Player71522607</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第108回</td><td class="">第110回</td></tr>
+<tr><td class="c">246</td><td class="">Player77249640</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第69回</td><td class="">第71回</td></tr>
+<tr><td class="c">246</td><td class="">Player84146791</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第71回</td><td class="">第72回</td></tr>
+<tr><td class="c">246</td><td class="">Player9047202</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第71回</td><td class="">第83回</td></tr>
+<tr><td class="c">246</td><td class="">ST.tailly</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第68回</td><td class="">第69回</td></tr>
+<tr><td class="c">246</td><td class="">TANUKI</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第70回</td><td class="">第83回</td></tr>
+<tr><td class="c">246</td><td class="">TATATATATATATATA</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第93回</td><td class="">第96回</td></tr>
+<tr><td class="c">246</td><td class="">TOSHI alternative</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第2回</td></tr>
+<tr><td class="c">246</td><td class="">bombsoldier</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第44回</td><td class="">第47回</td></tr>
+<tr><td class="c">246</td><td class="">suzuka</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第45回</td></tr>
+<tr><td class="c">246</td><td class="">yoshi(右手とねこ)</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第83回</td><td class="">第85回</td></tr>
+<tr><td class="c">246</td><td class="">かずまんだ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第64回</td><td class="">第65回</td></tr>
+<tr><td class="c">246</td><td class="">かっぱみ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第44回</td><td class="">第45回</td></tr>
+<tr><td class="c">246</td><td class="">ぐれい</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第47回</td><td class="">第49回</td></tr>
+<tr><td class="c">246</td><td class="">こさか</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第74回</td><td class="">第75回</td></tr>
+<tr><td class="c">246</td><td class="">ごよごよ2</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第73回</td><td class="">第74回</td></tr>
+<tr><td class="c">246</td><td class="">さざさん</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第12回</td><td class="">第13回</td></tr>
+<tr><td class="c">246</td><td class="">しぃた</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第44回</td><td class="">第45回</td></tr>
+<tr><td class="c">246</td><td class="">しらいし@GBVS</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第72回</td><td class="">第86回</td></tr>
+<tr><td class="c">246</td><td class="">にわとり</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第62回</td></tr>
+<tr><td class="c">246</td><td class="">のっぺりミント</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第60回</td><td class="">第94回</td></tr>
+<tr><td class="c">246</td><td class="">ばどら</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第59回</td><td class="">第100回</td></tr>
+<tr><td class="c">246</td><td class="">ふわふわ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第18回</td><td class="">第26回</td></tr>
+<tr><td class="c">246</td><td class="">ほたて艦長</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第45回</td></tr>
+<tr><td class="c">246</td><td class="">まりも</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第17回</td><td class="">第50回</td></tr>
+<tr><td class="c">246</td><td class="">まーぼ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第3回</td><td class="">第12回</td></tr>
+<tr><td class="c">246</td><td class="">よしだ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第66回</td><td class="">第69回</td></tr>
+<tr><td class="c">246</td><td class="">りあん</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第22回</td><td class="">第26回</td></tr>
+<tr><td class="c">246</td><td class="">りょうさん</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第60回</td><td class="">第94回</td></tr>
+<tr><td class="c">246</td><td class="">ろじうら</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第74回</td><td class="">第79回</td></tr>
+<tr><td class="c">246</td><td class="">エムジマ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第11回</td><td class="">第42回</td></tr>
+<tr><td class="c">246</td><td class="">カシミール@はだメタ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第49回</td><td class="">第65回</td></tr>
+<tr><td class="c">246</td><td class="">カピたん</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第93回</td><td class="">第95回</td></tr>
+<tr><td class="c">246</td><td class="">ガンダマン</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第66回</td><td class="">第80回</td></tr>
+<tr><td class="c">246</td><td class="">クロガネ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第44回</td><td class="">第45回</td></tr>
+<tr><td class="c">246</td><td class="">コロク</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第100回</td><td class="">第103回</td></tr>
+<tr><td class="c">246</td><td class="">コーティ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第25回</td><td class="">第27回</td></tr>
+<tr><td class="c">246</td><td class="">ナルチュウ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第2回</td></tr>
+<tr><td class="c">246</td><td class="">ファンタ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第43回</td></tr>
+<tr><td class="c">246</td><td class="">マキトモ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第2回</td></tr>
+<tr><td class="c">246</td><td class="">マジックキノコ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第72回</td><td class="">第77回</td></tr>
+<tr><td class="c">246</td><td class="">ユウ</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第100回</td><td class="">第108回</td></tr>
+<tr><td class="c">246</td><td class="">夜桜りっと</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第52回</td><td class="">第63回</td></tr>
+<tr><td class="c">246</td><td class="">来栖川和人</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第41回</td><td class="">第50回</td></tr>
+<tr><td class="c">246</td><td class="">椎名猪口</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第17回</td><td class="">第19回</td></tr>
+<tr><td class="c">246</td><td class="">椿</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第41回</td><td class="">第42回</td></tr>
+<tr><td class="c">246</td><td class="">深緑伍華</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第78回</td><td class="">第88回</td></tr>
+<tr><td class="c">246</td><td class="">珈月翠</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第56回</td><td class="">第57回</td></tr>
+<tr><td class="c">246</td><td class="">粗飴あにら(ららめか)</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第40回</td><td class="">第42回</td></tr>
+<tr><td class="c">246</td><td class="">紫蘇</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第96回</td><td class="">第100回</td></tr>
+<tr><td class="c">246</td><td class="">綾芽</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第92回</td><td class="">第93回</td></tr>
+<tr><td class="c">246</td><td class="">虚罒眠人(うめみんつ)</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第71回</td><td class="">第73回</td></tr>
+<tr><td class="c">246</td><td class="">雨雪☔</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第98回</td><td class="">第105回</td></tr>
+<tr><td class="c">246</td><td class="">高橋&#x27;</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第18回</td><td class="">第44回</td></tr>
+<tr><td class="c">246</td><td class="">魅世凛</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第43回</td></tr>
+<tr><td class="c">246</td><td class="">재쿠</td><td class="c">2</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第100回</td><td class="">第102回</td></tr>
+<tr><td class="c">308</td><td class="">おずさん</td><td class="c">1</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="">第102回</td><td class="">第102回</td></tr>
+<tr><td class="c">309</td><td class="">47cake</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第95回</td><td class="">第95回</td></tr>
+<tr><td class="c">309</td><td class="">BH</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第5回</td><td class="">第5回</td></tr>
+<tr><td class="c">309</td><td class="">B、B(びーびー)</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第96回</td><td class="">第96回</td></tr>
+<tr><td class="c">309</td><td class="">Default</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第104回</td><td class="">第104回</td></tr>
+<tr><td class="c">309</td><td class="">FISEL(フィセル)@Chrono Re:birth</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第42回</td></tr>
+<tr><td class="c">309</td><td class="">Federico Sohns</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第32回</td><td class="">第32回</td></tr>
+<tr><td class="c">309</td><td class="">G・Ahare</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第49回</td><td class="">第49回</td></tr>
+<tr><td class="c">309</td><td class="">Haruhi</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第3回</td><td class="">第3回</td></tr>
+<tr><td class="c">309</td><td class="">IKE</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第88回</td><td class="">第88回</td></tr>
+<tr><td class="c">309</td><td class="">Iorishiki</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第59回</td><td class="">第59回</td></tr>
+<tr><td class="c">309</td><td class="">Kore</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第6回</td><td class="">第6回</td></tr>
+<tr><td class="c">309</td><td class="">Makolas</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第1回</td></tr>
+<tr><td class="c">309</td><td class="">Navstar</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第78回</td><td class="">第78回</td></tr>
+<tr><td class="c">309</td><td class="">Player14052811</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第62回</td><td class="">第62回</td></tr>
+<tr><td class="c">309</td><td class="">Player15120211</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第85回</td><td class="">第85回</td></tr>
+<tr><td class="c">309</td><td class="">Player2003605</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第60回</td><td class="">第60回</td></tr>
+<tr><td class="c">309</td><td class="">Player24565194</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第77回</td><td class="">第77回</td></tr>
+<tr><td class="c">309</td><td class="">Player32261637</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第96回</td><td class="">第96回</td></tr>
+<tr><td class="c">309</td><td class="">Player42881019</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第78回</td><td class="">第78回</td></tr>
+<tr><td class="c">309</td><td class="">Player43713170</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第62回</td><td class="">第62回</td></tr>
+<tr><td class="c">309</td><td class="">Player44122511</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第46回</td><td class="">第46回</td></tr>
+<tr><td class="c">309</td><td class="">Player44221102</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第102回</td><td class="">第102回</td></tr>
+<tr><td class="c">309</td><td class="">Player4886568</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第74回</td><td class="">第74回</td></tr>
+<tr><td class="c">309</td><td class="">Player48920603</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第75回</td><td class="">第75回</td></tr>
+<tr><td class="c">309</td><td class="">Player51492939</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第99回</td><td class="">第99回</td></tr>
+<tr><td class="c">309</td><td class="">Player6144631</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第78回</td><td class="">第78回</td></tr>
+<tr><td class="c">309</td><td class="">Player79019875</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第74回</td><td class="">第74回</td></tr>
+<tr><td class="c">309</td><td class="">Remora</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第3回</td><td class="">第3回</td></tr>
+<tr><td class="c">309</td><td class="">Yucc@</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第91回</td><td class="">第91回</td></tr>
+<tr><td class="c">309</td><td class="">ZackyWild</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第14回</td><td class="">第14回</td></tr>
+<tr><td class="c">309</td><td class="">bunz0u</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第1回</td></tr>
+<tr><td class="c">309</td><td class="">chip</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第97回</td><td class="">第97回</td></tr>
+<tr><td class="c">309</td><td class="">fruit_npuch</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第50回</td><td class="">第50回</td></tr>
+<tr><td class="c">309</td><td class="">noritotamago</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第78回</td><td class="">第78回</td></tr>
+<tr><td class="c">309</td><td class="">ororo</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第65回</td><td class="">第65回</td></tr>
+<tr><td class="c">309</td><td class="">rsei</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第43回</td></tr>
+<tr><td class="c">309</td><td class="">sakuya</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第97回</td><td class="">第97回</td></tr>
+<tr><td class="c">309</td><td class="">sentaro</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第4回</td><td class="">第4回</td></tr>
+<tr><td class="c">309</td><td class="">yaatera</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第63回</td><td class="">第63回</td></tr>
+<tr><td class="c">309</td><td class="">zzz</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第81回</td><td class="">第81回</td></tr>
+<tr><td class="c">309</td><td class="">あさせ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第57回</td><td class="">第57回</td></tr>
+<tr><td class="c">309</td><td class="">あめ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第100回</td><td class="">第100回</td></tr>
+<tr><td class="c">309</td><td class="">ありさ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第44回</td><td class="">第44回</td></tr>
+<tr><td class="c">309</td><td class="">いす</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第100回</td><td class="">第100回</td></tr>
+<tr><td class="c">309</td><td class="">うずら</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第76回</td><td class="">第76回</td></tr>
+<tr><td class="c">309</td><td class="">うな</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第40回</td><td class="">第40回</td></tr>
+<tr><td class="c">309</td><td class="">えれ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第74回</td><td class="">第74回</td></tr>
+<tr><td class="c">309</td><td class="">おいしい棒</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第9回</td><td class="">第9回</td></tr>
+<tr><td class="c">309</td><td class="">おがわ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第49回</td><td class="">第49回</td></tr>
+<tr><td class="c">309</td><td class="">おでん</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第42回</td></tr>
+<tr><td class="c">309</td><td class="">おれし</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第49回</td><td class="">第49回</td></tr>
+<tr><td class="c">309</td><td class="">かげつ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第79回</td><td class="">第79回</td></tr>
+<tr><td class="c">309</td><td class="">くらーけん</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第100回</td><td class="">第100回</td></tr>
+<tr><td class="c">309</td><td class="">さくま</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第5回</td><td class="">第5回</td></tr>
+<tr><td class="c">309</td><td class="">しおひがり</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第17回</td><td class="">第17回</td></tr>
+<tr><td class="c">309</td><td class="">しゅーち</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第57回</td><td class="">第57回</td></tr>
+<tr><td class="c">309</td><td class="">ぜふぁ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第41回</td><td class="">第41回</td></tr>
+<tr><td class="c">309</td><td class="">そんじょー</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第18回</td><td class="">第18回</td></tr>
+<tr><td class="c">309</td><td class="">たかなし</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第100回</td><td class="">第100回</td></tr>
+<tr><td class="c">309</td><td class="">たかぼー</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第57回</td><td class="">第57回</td></tr>
+<tr><td class="c">309</td><td class="">ちゅねみ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第75回</td><td class="">第75回</td></tr>
+<tr><td class="c">309</td><td class="">ちょめじP</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第43回</td></tr>
+<tr><td class="c">309</td><td class="">とんぬら</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第70回</td><td class="">第70回</td></tr>
+<tr><td class="c">309</td><td class="">とーます</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第66回</td><td class="">第66回</td></tr>
+<tr><td class="c">309</td><td class="">なかにひと</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第53回</td><td class="">第53回</td></tr>
+<tr><td class="c">309</td><td class="">なぎ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第87回</td><td class="">第87回</td></tr>
+<tr><td class="c">309</td><td class="">ななき</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第14回</td><td class="">第14回</td></tr>
+<tr><td class="c">309</td><td class="">ななーしゃ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第67回</td><td class="">第67回</td></tr>
+<tr><td class="c">309</td><td class="">なりやす🐱</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第21回</td><td class="">第21回</td></tr>
+<tr><td class="c">309</td><td class="">にんじんとりにく</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第108回</td><td class="">第108回</td></tr>
+<tr><td class="c">309</td><td class="">のっぽ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第96回</td><td class="">第96回</td></tr>
+<tr><td class="c">309</td><td class="">はんぺん</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第94回</td><td class="">第94回</td></tr>
+<tr><td class="c">309</td><td class="">ひじひざ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第16回</td><td class="">第16回</td></tr>
+<tr><td class="c">309</td><td class="">ひら</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第87回</td><td class="">第87回</td></tr>
+<tr><td class="c">309</td><td class="">ふぁて</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第103回</td><td class="">第103回</td></tr>
+<tr><td class="c">309</td><td class="">へビースモーカー大佐</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第100回</td><td class="">第100回</td></tr>
+<tr><td class="c">309</td><td class="">まさやん</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第45回</td><td class="">第45回</td></tr>
+<tr><td class="c">309</td><td class="">みかみじゅく</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第42回</td></tr>
+<tr><td class="c">309</td><td class="">みかるん</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第75回</td><td class="">第75回</td></tr>
+<tr><td class="c">309</td><td class="">みかん</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第64回</td><td class="">第64回</td></tr>
+<tr><td class="c">309</td><td class="">もぐら</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第23回</td><td class="">第23回</td></tr>
+<tr><td class="c">309</td><td class="">よふみ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第100回</td><td class="">第100回</td></tr>
+<tr><td class="c">309</td><td class="">らげ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第74回</td><td class="">第74回</td></tr>
+<tr><td class="c">309</td><td class="">イッケー</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第108回</td><td class="">第108回</td></tr>
+<tr><td class="c">309</td><td class="">オーガスレイヤーKサン</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第3回</td><td class="">第3回</td></tr>
+<tr><td class="c">309</td><td class="">カエデ🐏ゲーム実況🐏</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第80回</td><td class="">第80回</td></tr>
+<tr><td class="c">309</td><td class="">カズ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第3回</td><td class="">第3回</td></tr>
+<tr><td class="c">309</td><td class="">クマ@kuma2124</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第60回</td><td class="">第60回</td></tr>
+<tr><td class="c">309</td><td class="">クロモン</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第43回</td></tr>
+<tr><td class="c">309</td><td class="">コウセイ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第42回</td></tr>
+<tr><td class="c">309</td><td class="">スギ_vs</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第43回</td></tr>
+<tr><td class="c">309</td><td class="">ソウル</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第78回</td><td class="">第78回</td></tr>
+<tr><td class="c">309</td><td class="">タラコ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第5回</td><td class="">第5回</td></tr>
+<tr><td class="c">309</td><td class="">トリス</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第1回</td><td class="">第1回</td></tr>
+<tr><td class="c">309</td><td class="">ナルガロッチ界隈</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第99回</td><td class="">第99回</td></tr>
+<tr><td class="c">309</td><td class="">ハサミ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第17回</td><td class="">第17回</td></tr>
+<tr><td class="c">309</td><td class="">ハス</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第43回</td></tr>
+<tr><td class="c">309</td><td class="">バサ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第100回</td><td class="">第100回</td></tr>
+<tr><td class="c">309</td><td class="">パトリシアオブエンド</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第2回</td><td class="">第2回</td></tr>
+<tr><td class="c">309</td><td class="">ヒョーぺど</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第43回</td></tr>
+<tr><td class="c">309</td><td class="">フィンチ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第55回</td><td class="">第55回</td></tr>
+<tr><td class="c">309</td><td class="">ベイビー</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第49回</td><td class="">第49回</td></tr>
+<tr><td class="c">309</td><td class="">マテオKK</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第5回</td><td class="">第5回</td></tr>
+<tr><td class="c">309</td><td class="">マトコン</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第60回</td><td class="">第60回</td></tr>
+<tr><td class="c">309</td><td class="">ミダイル</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第19回</td><td class="">第19回</td></tr>
+<tr><td class="c">309</td><td class="">モンキーＳ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第100回</td><td class="">第100回</td></tr>
+<tr><td class="c">309</td><td class="">ラボモンスターを倒す男</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第110回</td><td class="">第110回</td></tr>
+<tr><td class="c">309</td><td class="">ルイ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第75回</td><td class="">第75回</td></tr>
+<tr><td class="c">309</td><td class="">傘兎</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第5回</td><td class="">第5回</td></tr>
+<tr><td class="c">309</td><td class="">入葉@タスキル</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第50回</td><td class="">第50回</td></tr>
+<tr><td class="c">309</td><td class="">八咫烏(焼き鳥)</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第52回</td><td class="">第52回</td></tr>
+<tr><td class="c">309</td><td class="">内山の大将</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第47回</td><td class="">第47回</td></tr>
+<tr><td class="c">309</td><td class="">悔い改めて</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第60回</td><td class="">第60回</td></tr>
+<tr><td class="c">309</td><td class="">明るくて力強くて綺麗な女</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第46回</td><td class="">第46回</td></tr>
+<tr><td class="c">309</td><td class="">暗黒ヨードル（GBVS）</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第5回</td><td class="">第5回</td></tr>
+<tr><td class="c">309</td><td class="">桃琵さざめ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第45回</td><td class="">第45回</td></tr>
+<tr><td class="c">309</td><td class="">桜井ゆうた</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第44回</td><td class="">第44回</td></tr>
+<tr><td class="c">309</td><td class="">殺虫剤</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第75回</td><td class="">第75回</td></tr>
+<tr><td class="c">309</td><td class="">毒田</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第3回</td><td class="">第3回</td></tr>
+<tr><td class="c">309</td><td class="">沢田けんたろー</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第69回</td><td class="">第69回</td></tr>
+<tr><td class="c">309</td><td class="">点三</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第6回</td><td class="">第6回</td></tr>
+<tr><td class="c">309</td><td class="">犬児</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第42回</td></tr>
+<tr><td class="c">309</td><td class="">白虎</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第72回</td><td class="">第72回</td></tr>
+<tr><td class="c">309</td><td class="">穢土転生した千利休</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第63回</td><td class="">第63回</td></tr>
+<tr><td class="c">309</td><td class="">綾(りょう)</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第100回</td><td class="">第100回</td></tr>
+<tr><td class="c">309</td><td class="">花鳥さん</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第74回</td><td class="">第74回</td></tr>
+<tr><td class="c">309</td><td class="">荒引しゃう@新人Vtuber</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第44回</td><td class="">第44回</td></tr>
+<tr><td class="c">309</td><td class="">金縛り</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第43回</td><td class="">第43回</td></tr>
+<tr><td class="c">309</td><td class="">零式/れーしき</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第63回</td><td class="">第63回</td></tr>
+<tr><td class="c">309</td><td class="">響</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第110回</td><td class="">第110回</td></tr>
+<tr><td class="c">309</td><td class="">馬Uma</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第13回</td><td class="">第13回</td></tr>
+<tr><td class="c">309</td><td class="">騎空帝マックス</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第88回</td><td class="">第88回</td></tr>
+<tr><td class="c">309</td><td class="">鱧</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第42回</td><td class="">第42回</td></tr>
+<tr><td class="c">309</td><td class="">ｷｻﾗｷﾞ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第103回</td><td class="">第103回</td></tr>
+<tr><td class="c">309</td><td class="">ﾈﾑｻﾝﾎﾞ</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第72回</td><td class="">第72回</td></tr>
+<tr><td class="c">309</td><td class="">🐷とんれい🐷</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="">第14回</td><td class="">第14回</td></tr></table></div></section>
+<footer>主催：ゆず爺（<a href="https://x.com/yuzuji" target="_blank" rel="noopener">@yuzuji</a>） ／ <a href="https://www.youtube.com/channel/UC1x6yn6vppwqYis4yDf-xgg" target="_blank" rel="noopener">YouTube</a> ／ <a href="https://tonamel.com/organize/j8s6q/competition" target="_blank" rel="noopener">Tonamel主催ページ</a> ／ <a href="https://wikiwiki.jp/yuzuji/" target="_blank" rel="noopener">ゆず爺杯Wiki</a></footer>
+</body>
+</html>
