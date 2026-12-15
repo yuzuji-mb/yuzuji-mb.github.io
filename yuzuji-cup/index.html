@@ -28,18 +28,20 @@
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:var(--text-body)}
-a{color:var(--green-bright)}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:var(--text-body);font-optical-sizing:auto}
+a{color:var(--green-bright);touch-action:manipulation}
 img{max-width:100%}
 
 /* ---------- header: borderless over the hero, separates on scroll ---------- */
 header{position:fixed;inset:0 0 auto 0;z-index:20;transition:background-color 200ms var(--ease),box-shadow 200ms var(--ease)}
 header .nav{max-width:1120px;margin:auto;display:flex;gap:26px;align-items:center;padding:16px 20px;flex-wrap:wrap}
-header .logo{font-weight:900;font-size:1.375rem;letter-spacing:-.02em;color:var(--on-green);text-decoration:none;margin-right:6px}
+header .logo{font-weight:900;font-size:1.375rem;letter-spacing:-.02em;color:var(--on-green);text-decoration:none;margin-right:6px;transition:opacity 120ms ease-out}
+header .logo:active{opacity:.7}
 header .logo span{color:var(--yellow)}
-header a.nl{color:var(--on-green-sub);text-decoration:none;font-size:var(--text-sm);font-weight:500;transition:color 180ms var(--ease)}
+header a.nl{color:var(--on-green-sub);text-decoration:none;font-size:var(--text-sm);font-weight:500;transition:color 180ms var(--ease),opacity 120ms ease-out}
 header a.nl:hover{color:var(--on-green)}
-header.scrolled{background:rgba(255,255,255,.96);box-shadow:0 1px 0 var(--line)}
+header a.nl:active{opacity:.55}
+header.scrolled{background:rgba(255,255,255,.78);box-shadow:0 1px 0 var(--line),inset 0 1px 0 rgba(255,255,255,.65);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%)}
 header.scrolled .logo{color:var(--ink)}
 header.scrolled .logo span{color:var(--green)}
 header.scrolled a.nl{color:var(--muted)}
@@ -58,8 +60,10 @@ header.scrolled a.nl:hover{color:var(--green)}
 .next .cta{margin-top:26px;display:flex;gap:22px;justify-content:center;align-items:center;flex-wrap:wrap}
 .btn{display:inline-block;background:var(--yellow);color:#3a2f00;font-weight:800;text-decoration:none;padding:14px 34px;border-radius:999px;font-size:var(--text-body);transition:transform 180ms var(--ease),background-color 180ms var(--ease)}
 .btn:hover{background:var(--yellow-deep);transform:translateY(-2px)}
-.txtlink{color:var(--green);font-weight:700;text-decoration:none;border-bottom:2px solid var(--yellow);padding-bottom:2px;transition:color 180ms var(--ease),border-color 180ms var(--ease)}
+.btn:active{transform:scale(0.97);transition:transform 100ms ease-out}
+.txtlink{color:var(--green);font-weight:700;text-decoration:none;border-bottom:2px solid var(--yellow);padding-bottom:2px;transition:color 180ms var(--ease),border-color 180ms var(--ease),opacity 120ms ease-out}
 .txtlink:hover{color:var(--green-bright);border-color:var(--green-bright)}
+.txtlink:active{opacity:.55}
 
 /* ---------- sections ---------- */
 section{max-width:1120px;margin:auto;padding:76px 20px 4px}
@@ -87,6 +91,7 @@ ul.facts li:first-child{border-top:1px solid var(--line)}
 .links{border-top:1px solid var(--line)}
 .links a.row{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:22px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;transition:background-color 180ms var(--ease),padding-left 180ms var(--ease)}
 .links a.row:hover{background:var(--surface);padding-left:12px}
+.links a.row:active{background:var(--surface)}
 .links .t{font-weight:800;color:var(--ink)}
 .links .d{color:var(--muted);font-size:var(--text-sm);text-align:right}
 .links a.row::after{content:"→";color:var(--green);font-weight:900;flex:none}
@@ -104,6 +109,8 @@ td.win{color:var(--green);font-weight:800}
 /* footer: deep green bookend */
 footer{margin-top:96px;background:var(--green-deep);color:var(--on-green-sub);padding:44px 20px;text-align:center;font-size:var(--text-sm)}
 footer a{color:var(--yellow);text-decoration:none}
+td a,footer a{transition:opacity 120ms ease-out}
+td a:active,footer a:active{opacity:.6}
 footer a:hover{text-decoration:underline}
 
 /* ---------- motion ---------- */
@@ -127,8 +134,12 @@ footer a:hover{text-decoration:underline}
 }
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
+  *,*::before,*::after{animation:none!important;transition-property:opacity!important;transition-duration:200ms!important;transition-timing-function:ease!important}
   .rv{opacity:1;transform:none}
+  .btn:hover,.btn:active{transform:none}
+}
+@media (prefers-reduced-transparency: reduce){
+  header.scrolled{background:#ffffff;backdrop-filter:none;-webkit-backdrop-filter:none}
 }
 </style>
 </head>
